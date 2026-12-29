@@ -1,0 +1,12 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="home" android:shortcutShortLabel="@string/shortcut_home">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="app.scrollsilk.android"
+            android:targetClass="app.scrollsilk.android.HomeActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="settings" android:shortcutShortLabel="@string/shortcut_settings">
+        <intent android:action="app.scrollsilk.android.SETTINGS"
+            android:targetPackage="app.scrollsilk.android"
+            android:targetClass="app.scrollsilk.android.MainActivity" />
+    </shortcut>
+</shortcuts>
