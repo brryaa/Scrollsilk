@@ -4,7 +4,7 @@
 
 **Scroll through an Android app and save a single PNG.** ScrollSilk matches the moving part of the page so sticky headers and bottom bars can stay at the ends. You can scroll by hand, adjust the frame and check the last line before saving.
 
-[简体中文](README.zh-CN.md) · [See the full 720 × 5100 capture](docs/with-bars.png) · [Reproduce the test](docs/REPRODUCE.md)
+[Download APK](https://github.com/brryaa/Scrollsilk/releases/tag/v0.2.0-preview) · [简体中文](README.zh-CN.md) · [See the full 720 × 5100 capture](docs/with-bars.png) · [Reproduce the test](docs/REPRODUCE.md)
 
 <p align="center">
   <img width="30%" alt="ScrollSilk home screen" src="docs/home-en.png">
@@ -16,7 +16,7 @@
 
 Android 14 or newer · Portrait · English and Simplified Chinese · Preview build
 
-1. Build the app below. Open **ScrollSilk** and enable its accessibility service if you are comfortable with the access described below.
+1. Install the preview APK from [Releases](https://github.com/brryaa/Scrollsilk/releases/tag/v0.2.0-preview), or build the app below. Open **ScrollSilk** and enable its accessibility service if you are comfortable with the access described below.
 2. Tap **Show frame button**, open the target page and tap **Frame**. Drag the top and bottom edges to exclude anything you do not want.
 3. Tap **Auto**, or use **Manual** and swipe slowly by half a screen. If the overlap is lost, scroll back a little.
 4. Tap **Done** to finish, or let Auto detect the end. Check the preview and **Save** to `Pictures/ScrollSilk` or **Share**. Hold Done to cancel.

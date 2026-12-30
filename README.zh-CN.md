@@ -4,7 +4,7 @@
 
 **一页到底，收成一卷。** Android 滚动截屏工具。拼接时优先对齐滚动的正文，让固定顶栏和底栏各保留一次。可以手动调整范围，保存前能检查末尾有没有漏掉。
 
-[English](README.md) · [看完整实测长图](docs/with-bars.png) · [复现实验](docs/REPRODUCE.md)
+[下载 APK](https://github.com/brryaa/Scrollsilk/releases/tag/v0.2.0-preview) · [English](README.md) · [看完整实测长图](docs/with-bars.png) · [复现实验](docs/REPRODUCE.md)
 
 <p align="center">
   <img width="30%" alt="中文主界面" src="docs/home-zh.png">
@@ -16,7 +16,7 @@
 
 适用 Android 14 及以上版本，当前支持竖屏、简体中文和英文。此版本为预览版。
 
-1. 按下方命令构建安装。先了解下方权限说明，再决定是否启用「一卷长图」无障碍服务。
+1. 从 [Releases](https://github.com/brryaa/Scrollsilk/releases/tag/v0.2.0-preview) 下载预览版 APK，也可以按下方命令构建安装。先了解下方权限说明，再决定是否启用「一卷长图」无障碍服务。
 2. 点「显示取景浮钮」，打开目标页面，点「取景」。拖动上下边界调整范围。
 3. 选「自动滚动」，或用「手动滑动」每次上滑约半屏。对不齐时，向下滑回一点再继续。
 4. 点「完成」或等程序确认页尾。核对最后一行后，保存到相册的 `Pictures/ScrollSilk` 或直接分享。长按「完成」取消本次截屏。
